@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache openvpn oath-toolkit-oathtool iptables ip6tables iproute2 bash
 
